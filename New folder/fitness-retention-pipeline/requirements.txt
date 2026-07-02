@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+# UI layer (app.py) — altair ships with streamlit:
+streamlit

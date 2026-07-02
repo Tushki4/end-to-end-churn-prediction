@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated at runtime (regenerate by running the pipeline)
+sample_data/
+activation_output/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
